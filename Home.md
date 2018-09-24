@@ -1,5 +1,5 @@
 # IWVG. Control de versiones
-* Crear un proyecto Maven llamado: nombre.apellido.SVC.miw.upm.es, versión 1.0.0
+* Crear un proyecto Maven llamado: alejandro.delpuerto.SVC.miw.upm.es, versión 1.0.0
 * El nivel de log será debug
 * Subirlo a un repositorio remoto de Git
 * Conectarlo con Travis-CI con lanzamiento de test de forma automática
